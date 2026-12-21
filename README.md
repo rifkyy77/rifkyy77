@@ -7,4 +7,4 @@ Informatics student at Universitas Multimedia Nusantara, looking for a Software 
 - **BarangKu**: lost and found mobile app (Kotlin, Jetpack Compose)
 - **Library Information System**: web app (Node.js, MySQL)
 - **Malaria cell image classification** (Python, CNN, Grad-CAM)
-- **Statistical data analysis** (RStudio, SPSS)
+- **Statistical data analysis** (R, RStudio)
