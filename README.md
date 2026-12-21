@@ -4,6 +4,7 @@ Informatics student at Universitas Multimedia Nusantara, looking for a Software 
 
 ## Team projects
 
+- **JERAT**: first-person horror game with 9 endings (Unity, C#) | [Play on itch.io](https://rifky-fauzan.itch.io/jerat)
 - **BarangKu**: lost and found mobile app (Kotlin, Jetpack Compose)
 - **Library Information System**: web app (Node.js, MySQL)
 - **Malaria cell image classification** (Python, CNN, Grad-CAM)
